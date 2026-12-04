@@ -1,4 +1,4 @@
-# B2-Brownie-Feeder
+# B2 – Intelligent Assistive Feeding System
 
 ## Table of Contents
 
