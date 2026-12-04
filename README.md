@@ -49,7 +49,7 @@ The system is broken down into multiple connected subsystems, responsible for sp
 
 ### 3.1 System Architecture Diagram
 <p align="center">
-  <img width="80%" alt="System Architecture Diagram" src="https://github.com/user-attachments/assets/6bae871c-a53a-4835-a6f4-6c46d7c11639" />
+ <img width="850" alt="System Architecture Diagram" src="docs/images/728014453-6bae871c-a53a-4835-a6f4-6c46d7c11639.png" />
 </p>
 
 <p align="center">
@@ -87,7 +87,7 @@ The system is broken down into multiple connected subsystems, responsible for sp
 All of the robot logic is in a single ROS 2 package, `feeding_motion`, and the node `feeding_sequence` in it tracks the end-to-end feeding cycle. Since it is the only node allowed to move the arm, every other node reports to it, which ensures `feeding_sequence` only moves on to the next step after the right reply has arrived.
 
 <p align="center">
-  <img width="90%" alt="ROS 2 Node Graph" src="https://github.com/user-attachments/assets/5a3bbadc-81cb-441e-bb18-a6fa80e6400e" />
+  <img width="900" alt="ROS 2 Node Graph" src="docs/images/725782000-5a3bbadc-81cb-441e-bb18-a6fa80e6400e.png" />
 </p>
 
 <p align="center">
@@ -163,8 +163,8 @@ Control over the gripper as well as feedback from the gripper is communicated wi
 ### 3.5 Coordinate Frames and Spatial Integration
 All arm targets are planned in `base_link`. The claw (`tcp`) and camera frames are fixed offsets from `tool0`, so a calibration change only updates one link.
 
-<p align="center">
-  <img width="80%" alt="Coordinate Frames and Spatial Integration" src="https://github.com/user-attachments/assets/6181d618-f813-453a-a6a5-7720e8d386ce" />
+<p align="center"> 
+ <img width="800" alt="Coordinate Frames and Spatial Integration" src="docs/images/724425567-6181d618-f813-453a-a6a5-7720e8d386ce.png" />
 </p>
 
 <p align="center">
@@ -328,9 +328,9 @@ The mechanical STEP files are retained in the original private team repository a
 
 This section describes the assembly of the mechanics of the custom End-Effector. The assembly consists of eleven 3D-printed parts, two 6205-2RS bearings, a servo motor and its corresponding horn.
 
-<p align="center">
-  <img width="48%" alt="Assembled End-Effector - Perspective 1" src="https://github.com/user-attachments/assets/6e8865ee-3126-459a-8c5a-978b8c0dbe5c" />
-  <img width="48%" alt="Assembled End-Effector - Perspective 2" src="https://github.com/user-attachments/assets/e0b80a52-a240-4340-806a-c1286503ee15" />
+<p align="center"> 
+ <img width="48%" alt="Assembled End-Effector - Perspective 1" src="docs/images/724643319-6e8865ee-3126-459a-8c5a-978b8c0dbe5c.png" />
+ <img width="48%" alt="Assembled End-Effector - Perspective 2" src="docs/images/724643616-e0b80a52-a240-4340-806a-c1286503ee15.png" />
 </p>
 
 <p align="center">
@@ -360,21 +360,27 @@ The exploded CAD view below demonstrates the mechanical assembly of the end effe
 
 #### 7.3.1 Exploded View - Perspective 1
 
-<img width="588" height="497" alt="Screenshot 2026-12-01 at 5 52 03 pm" src="https://github.com/user-attachments/assets/2ac3abf3-cb08-43ed-8add-6b63eb68b848" />
+
+
+<img width="588" alt="Exploded View - Perspective 1" src="docs/images/724612104-2ac3abf3-cb08-43ed-8add-6b63eb68b848.png" />
+
+
 
 
 *Figure 7.2: Exploded view of the custom end-effector - Perspective 1.*
 
 #### 7.3.2 Exploded View - Perspective 2
 
-<img width="604" height="493" alt="Screenshot 2026-12-01 at 5 52 18 pm" src="https://github.com/user-attachments/assets/53eae46c-a493-4302-b798-4ef0ef24b034" />
+
+<img width="604" alt="Exploded View - Perspective 2" src="docs/images/724612324-53eae46c-a493-4302-b798-4ef0ef24b034.png" />
+
 
 
 *Figure 7.3: Exploded view of the custom end-effector - Perspective 2.*
 
 #### 7.3.3 Exploded View - Perspective 3
 
-<img width="608" height="469" alt="Screenshot 2026-12-01 at 5 52 34 pm" src="https://github.com/user-attachments/assets/6d54abc1-e832-4783-bbec-24e08ec30067" />
+<img width="608" alt="Exploded View - Perspective 3" src="docs/images/724612528-6d54abc1-e832-4783-bbec-24e08ec30067.png" />
 
 
 *Figure 7.4: Exploded view of the custom end-effector - Perspective 3.*
@@ -424,8 +430,7 @@ The final other component that has been applied is the electrolytic capacitor. T
 
 
 <p align="center">
-  <img width="90%" alt="End-Effector Electronics and Wiring" src="https://github.com/user-attachments/assets/eab295ea-946e-43e9-9262-4bbe4e65cd37" />
-  
+ <img width="900" alt="End-Effector Electronics and Wiring" src="docs/images/724812341-eab295ea-946e-43e9-9262-4bbe4e65cd37.jpg" />
 </p>
 
 <p align="center">
@@ -446,7 +451,7 @@ The final other component that has been applied is the electrolytic capacitor. T
 
 ### 8.3 Electrical Wiring Diagram
 <p align="center">
-  <img width="90%" alt="End-Effector Electronics and Wiring" src="https://github.com/user-attachments/assets/3bba8873-6764-488a-8d92-ec440e0365af" />
+ <img width="900" alt="Electrical Wiring Diagram" src="docs/images/724814356-3bba8873-6764-488a-8d92-ec440e0365af.png" />
 </p>
 
 <p align="center">
@@ -485,7 +490,7 @@ The values from the pressure sensor are also relayed back through HTTP requests 
 
 ### 9.2 Communication Architecture
 <p align="center">
-  <img width="95%" alt="Communication Architecture" src="https://github.com/user-attachments/assets/8888a3ad-8e4a-4725-b7a4-12fdc1db913e" />
+<img width="95%" alt="Communication Architecture" src="docs/images/724889370-8888a3ad-8e4a-4725-b7a4-12fdc1db913e.png" />
 </p>
 
 <p align="center">
@@ -528,8 +533,8 @@ The values from the pressure sensor are also relayed back through HTTP requests 
 
 ### 9.6 Continuous Command Transmission
 
-<p align="center">
-  <img width="95%" alt="Continuous Command Transmission" src="https://github.com/user-attachments/assets/1bdf1b9a-6ef9-4d97-acfb-8a5c60e573a1" />
+<p align="center">  
+ <img width="95%" alt="Continuous Command Transmission" src="docs/images/724889175-1bdf1b9a-6ef9-4d97-acfb-8a5c60e573a1.png" />
 </p>
 
 <p align="center">
@@ -893,7 +898,7 @@ RViz is used to visualise the robot’s real-time position, its planned movement
 | Live detections | `/vision/brownie_markers` | Brownies in the current camera view |
 
 <p align="center">
-  <img width="80%" alt="RViz view of a pick" src="https://github.com/user-attachments/assets/0dab1888-2103-4b88-a059-fc9b4fefd2b0" />
+ <img width="900" alt="RViz View of a Pick" src="docs/images/rviz_image.png" />
 </p>
 
 <p align="center">
@@ -973,7 +978,7 @@ Together, the GUI and RViz provide complementary views: RViz visualises the robo
 The full cycle is a closed loop, relying on feedback from sensors to decide its next move. Figure 13.1 shows each step of the cycle with the check that follows it, and if one fails, what its recovery path is instead of moving on to the next step. For example, a pad reading below 150 counts means the grip was missed, so the claw opens, lifts and returns to the table sweep, while a mouth that stays closed for 15 seconds leads the arm to put the brownie back rather than forcing the bite.
 
 <p align="center">
-  <img width="90%" alt="Closed-loop flowchart" src="https://github.com/user-attachments/assets/e3efef45-6c7d-45c0-a702-cfe0a477055e" />
+  <img width="900" alt="Closed-Loop Flowchart" src="docs/images/feeding_cycle.png" />
 </p>
 <p align="center"><em>Figure 13.1: Feeding cycle with every check and its failure path.</em></p>
 
