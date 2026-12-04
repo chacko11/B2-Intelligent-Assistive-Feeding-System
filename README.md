@@ -297,31 +297,30 @@ The custom end-effector requires nine 3D-printed components, with a total of ele
 All components are 3D-printed using ASA filament through FDM additive manufacturing.
 
 | Component | Material | Quantity | STL File |
-| :--- | :--- | :---: | :--- |
-| End-Effector Body | ASA | 1 | [Download STL](CAD/STL/EndEffectorBody.stl) |
-| Left Arm | ASA | 1 | [Download STL](CAD/STL/LeftArm.stl) |
-| Right Arm | ASA | 1 | [Download STL](CAD/STL/RightArm.stl) |
-| Left Angled Pincer | ASA | 1 | [Download STL](CAD/STL/PinserGripperAngledLeft.stl) |
-| Right Angled Pincer | ASA | 1 | [Download STL](CAD/STL/PinserGripperAngledRight.stl) |
-| Servo Gear | ASA | 1 | [Download STL](CAD/STL/ServoGear.stl) |
-| Servo Lock | ASA | 1 | [Download STL](CAD/STL/ServoLock.stl) |
-| Top Lock | ASA | 2 | [Download STL](CAD/STL/TopLock.stl) |
-| Bottom Lock | ASA | 2 | [Download STL](CAD/STL/BottomLock.stl) |
+|---|---|---|---|
+| End-Effector Body | ASA | 1 | `EndEffectorBody.stl` |
+| Left Arm | ASA | 1 | `LeftArm.stl` |
+| Right Arm | ASA | 1 | `RightArm.stl` |
+| Left Angled Pincer | ASA | 1 | `PinserGripperAngledLeft.stl` |
+| Right Angled Pincer | ASA | 1 | `PinserGripperAngledRight.stl` |
+| Servo Gear | ASA | 1 | `ServoGear.stl` |
+| Servo Lock | ASA | 1 | `ServoLock.stl` |
+| Top Lock | ASA | 2 | `TopLock.stl` |
+| Bottom Lock | ASA | 2 | `BottomLock.stl` |
 | **Total** | | **11** | |
 
 **Important:** Two instances of the Top Lock and Bottom Lock components must be printed. All remaining components require only one instance.
 
-All STL files can also be accessed through the [STL Directory](CAD/STL).
+The STL files are retained in the original private team repository and are not included in this public README-only repository.
 
 ### 6.2 STEP Files
 
-STEP files are provided to allow users to inspect, import and modify the mechanical design.
+The mechanical STEP files are retained in the original private team repository and are not included in this public README-only repository.
 
 | Component | Description | STEP File |
-| :--- | :--- | :--- |
-| End-Effector Assembly | Complete mechanical assembly of the custom end-effector | [STEP Directory](CAD/STEP) |
-| End-Effector Mounting Plate | Custom-machined aluminium mounting plate | [STEP Directory](CAD/STEP) |
-
+|---|---|---|
+| End-Effector Assembly | Complete mechanical assembly of the custom end-effector | `CAD/STEP` (private repository) |
+| End-Effector Mounting Plate | Custom-machined aluminium mounting plate | `CAD/STEP` (private repository) |
 
 ## 7. End-Effector Assembly Instructions
 
@@ -552,8 +551,8 @@ The values from the pressure sensor are also relayed back through HTTP requests 
 
 
 ### 9.8 Firmware Installation
-The ESP32 end-effector firmware can be accessed through the [Brownie Gripper Firmware](firmware) directory.
 
+The ESP32 end-effector firmware is retained in the original private team repository and is not included in this public README-only repository.
 
 The firmware can be set up through the use of the boards manager in the Arduino IDE. Firstly the correct board esp32 by Espressif Systems is required, this can be found by accessing Tools then Boards Manager. 
 
